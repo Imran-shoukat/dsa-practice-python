@@ -67,6 +67,6 @@ A structured collection of Data Structures and Algorithms (DSA) implementations 
 Clone the repository and run any file directly from your terminal:
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Imran-shoukat/dsa-practice-python.git
+cd dsa-practice-python
 python valid_paranthesis.py
