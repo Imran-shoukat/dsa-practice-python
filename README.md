@@ -68,5 +68,5 @@ Clone the repository and run any file directly from your terminal:
 
 ```bash
 git clone https://github.com/Imran-shoukat/dsa-practice-python.git
-cd dsa-practice-python
+cd dsa-practice-python/dsa_practice
 python valid_paranthesis.py
